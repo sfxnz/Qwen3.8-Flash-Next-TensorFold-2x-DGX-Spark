@@ -73,7 +73,7 @@ readme:
   defaults:
     - Engine: "TensorFold `{TF_SHA}` (v0.6.2), built into `{IMAGE}` from `docker/Dockerfile`"
     - Model: "`{MODEL}` at `{SNAPSHOT_SHA}`"
-    - Ranks: "`--tp {TP}`: rank 1 on `{WORKER_HOST}` first, then rank 0 (HTTP) on the head; rendezvous `{HEAD_IP}:{MASTER_PORT}`"
+    - Ranks: "`--tp {TP}`: rank 1 on the worker first, then rank 0 (HTTP) on the head; rendezvous `HEAD_IP:{MASTER_PORT}`"
     - "`--context`": "{CONTEXT} (the native window, on both ranks)"
     - "`--kv-dtype`": "`{KV_DTYPE}`"
     - MTP drafts: "`--mtp-drafts {MTP_DRAFTS} --mtp-confidence {MTP_CONFIDENCE}`"
